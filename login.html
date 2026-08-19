@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>tela login carai</title>
+<style>
+
+
+*{
+box-sizing: border-box;
+}
+
+body{
+    width: 100%;
+    height: 100%;
+}
+form{
+    width: 300px;
+    margin: 200px auto;
+    text-align: center;
+}
+input{
+    display: block;
+    margin: 10px auto;
+    width: 250px;
+    height: 30px;
+}
+</style>
+</head>
+<body>
+    <form>
+
+<h3>login</h3>
+<input type="text" placeholder="Login" id="Login">
+<input type="text" placeholder="Senha" id="Senha">
+<input type="submit" onclick="logar(); return false">
+
+</form>
+
+<script>
+    function logar(){
+        var login = document.getElementById("Login").value;
+        var Senha = document.getElementById("Senha").value;
+
+        if(login == "admin" && Senha == "admin"){
+            alert("voce é gay");
+            location.href = "home.html";
+        } else{
+            alert("Usuario ou senha incorretos");
+        }
+    }
+</script>
+
+</body>
+</html>
